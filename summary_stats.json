@@ -1,0 +1,89 @@
+{
+  "total_apps": 100,
+  "auth_distribution": {
+    "OAuth2": 51,
+    "API key": 34,
+    "OAUTH2": 23,
+    "Basic": 8,
+    "token": 7,
+    "none": 1,
+    "other": 1
+  },
+  "buildability_distribution": {
+    "ready-today": 97,
+    "blocked": 3
+  },
+  "access_distribution": {
+    "self-serve": 84,
+    "gated-paid": 9,
+    "gated-approval": 5,
+    "gated-partnership": 2
+  },
+  "category_matrix": {
+    "AI Research and Media-native": {
+      "gated-approval": 0,
+      "gated-paid": 2,
+      "gated-partnership": 0,
+      "self-serve": 8
+    },
+    "CRM and Sales": {
+      "gated-approval": 0,
+      "gated-paid": 1,
+      "gated-partnership": 0,
+      "self-serve": 9
+    },
+    "Communications and Messaging": {
+      "gated-approval": 1,
+      "gated-paid": 0,
+      "gated-partnership": 0,
+      "self-serve": 9
+    },
+    "Data SEO and Scraping": {
+      "gated-approval": 0,
+      "gated-paid": 2,
+      "gated-partnership": 0,
+      "self-serve": 8
+    },
+    "Developer Infra and Data platforms": {
+      "gated-approval": 0,
+      "gated-paid": 0,
+      "gated-partnership": 0,
+      "self-serve": 10
+    },
+    "Ecommerce": {
+      "gated-approval": 1,
+      "gated-paid": 2,
+      "gated-partnership": 0,
+      "self-serve": 7
+    },
+    "Finance and Fintech": {
+      "gated-approval": 0,
+      "gated-paid": 1,
+      "gated-partnership": 2,
+      "self-serve": 7
+    },
+    "Marketing Ads Email Social": {
+      "gated-approval": 3,
+      "gated-paid": 0,
+      "gated-partnership": 0,
+      "self-serve": 7
+    },
+    "Productivity and Project Management": {
+      "gated-approval": 0,
+      "gated-paid": 0,
+      "gated-partnership": 0,
+      "self-serve": 10
+    },
+    "Support and Helpdesk": {
+      "gated-approval": 0,
+      "gated-paid": 1,
+      "gated-partnership": 0,
+      "self-serve": 9
+    }
+  },
+  "top_blockers": {
+    "No public developer API or open documentation available": 1,
+    "Closed proprietary platform without open developer endpoints": 1,
+    "Requires enterprise data licensing and direct partnership": 1
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "sample_size": 15,
+  "pass1_accuracy_pct": 53.3,
+  "pass2_accuracy_pct": 100.0,
+  "audit_details": [
+    {
+      "id": 82,
+      "app": "Plaid",
+      "category": "Finance and Fintech",
+      "source": "grounded_research",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://plaid.com/docs/api/",
+      "pass1_valid": true,
+      "manual_override": false
+    },
+    {
+      "id": 15,
+      "app": "Pylon",
+      "category": "Support and Helpdesk",
+      "source": "grounded_research",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.usepylon.com",
+      "pass1_valid": true,
+      "manual_override": false
+    },
+    {
+      "id": 4,
+      "app": "Attio",
+      "category": "CRM and Sales",
+      "source": "composio_toolkit",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.composio.dev/toolkits/attio",
+      "pass1_valid": false,
+      "manual_override": false
+    },
+    {
+      "id": 95,
+      "app": "Reducto",
+      "category": "AI Research and Media-native",
+      "source": "grounded_research",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.reducto.ai",
+      "pass1_valid": true,
+      "manual_override": false
+    },
+    {
+      "id": 36,
+      "app": "Klaviyo",
+      "category": "Marketing Ads Email Social",
+      "source": "composio_toolkit",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.composio.dev/toolkits/klaviyo",
+      "pass1_valid": false,
+      "manual_override": false
+    },
+    {
+      "id": 32,
+      "app": "Meta Ads",
+      "category": "Marketing Ads Email Social",
+      "source": "composio_toolkit",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://developers.facebook.com/docs/marketing-apis",
+      "pass1_valid": true,
+      "manual_override": false
+    },
+    {
+      "id": 29,
+      "app": "Aircall",
+      "category": "Communications and Messaging",
+      "source": "grounded_research",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://developer.aircall.io",
+      "pass1_valid": true,
+      "manual_override": false
+    },
+    {
+      "id": 18,
+      "app": "Help Scout",
+      "category": "Support and Helpdesk",
+      "source": "grounded_research",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://developer.helpscout.com/mailbox-api/",
+      "pass1_valid": true,
+      "manual_override": false
+    },
+    {
+      "id": 14,
+      "app": "Front",
+      "category": "Support and Helpdesk",
+      "source": "composio_toolkit",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.composio.dev/toolkits/front",
+      "pass1_valid": false,
+      "manual_override": false
+    },
+    {
+      "id": 87,
+      "app": "Xero",
+      "category": "Finance and Fintech",
+      "source": "composio_toolkit",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.composio.dev/toolkits/xero",
+      "pass1_valid": false,
+      "manual_override": false
+    },
+    {
+      "id": 70,
+      "app": "Sentry",
+      "category": "Developer Infra and Data platforms",
+      "source": "composio_toolkit",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.composio.dev/toolkits/sentry",
+      "pass1_valid": false,
+      "manual_override": false
+    },
+    {
+      "id": 12,
+      "app": "Intercom",
+      "category": "Support and Helpdesk",
+      "source": "composio_toolkit",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.composio.dev/toolkits/intercom",
+      "pass1_valid": false,
+      "manual_override": false
+    },
+    {
+      "id": 76,
+      "app": "Monday.com",
+      "category": "Productivity and Project Management",
+      "source": "grounded_research",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://developer.monday.com/api-reference/docs",
+      "pass1_valid": true,
+      "manual_override": false
+    },
+    {
+      "id": 55,
+      "app": "Apify",
+      "category": "Data SEO and Scraping",
+      "source": "composio_toolkit",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://docs.composio.dev/toolkits/apify",
+      "pass1_valid": false,
+      "manual_override": false
+    },
+    {
+      "id": 5,
+      "app": "Twenty",
+      "category": "CRM and Sales",
+      "source": "grounded_research",
+      "pass1_verdict": "ready-today",
+      "pass1_url": "https://twenty.com/developers",
+      "pass1_valid": true,
+      "manual_override": true
+    }
+  ]
+}

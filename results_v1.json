@@ -1,0 +1,1884 @@
+[
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/salesforce",
+    "confidence": 0.95,
+    "app": "Salesforce",
+    "category": "CRM and Sales",
+    "id": 1,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/hubspot",
+    "confidence": 0.95,
+    "app": "HubSpot",
+    "category": "CRM and Sales",
+    "id": 2,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/pipedrive",
+    "confidence": 0.95,
+    "app": "Pipedrive",
+    "category": "CRM and Sales",
+    "id": 3,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/attio",
+    "confidence": 0.95,
+    "app": "Attio",
+    "category": "CRM and Sales",
+    "id": 4,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Open-source modern CRM",
+    "auth_methods": [
+      "API key",
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST and GraphQL",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://twenty.com/developers",
+    "confidence": 0.92,
+    "app": "Twenty",
+    "category": "CRM and Sales",
+    "id": 5,
+    "verification_status": "human_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Customizable work management platform",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developers.podio.com",
+    "confidence": 0.92,
+    "app": "Podio",
+    "category": "CRM and Sales",
+    "id": 6,
+    "verification_status": "human_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Cloud customer relationship management",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+    "confidence": 0.92,
+    "app": "Zoho CRM",
+    "category": "CRM and Sales",
+    "id": 7,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/close",
+    "confidence": 0.95,
+    "app": "Close",
+    "category": "CRM and Sales",
+    "id": 8,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Google Workspace native CRM",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.copper.com",
+    "confidence": 0.92,
+    "app": "Copper",
+    "category": "CRM and Sales",
+    "id": 9,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Financial services & PE CRM platform",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://help.dealcloud.com/hc/en-us/categories/360001717272-API",
+    "confidence": 0.92,
+    "app": "DealCloud",
+    "category": "CRM and Sales",
+    "id": 10,
+    "verification_status": "human_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/zendesk",
+    "confidence": 0.95,
+    "app": "Zendesk",
+    "category": "Support and Helpdesk",
+    "id": 11,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/intercom",
+    "confidence": 0.95,
+    "app": "Intercom",
+    "category": "Support and Helpdesk",
+    "id": 12,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/freshdesk",
+    "confidence": 0.95,
+    "app": "Freshdesk",
+    "category": "Support and Helpdesk",
+    "id": 13,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/front",
+    "confidence": 0.95,
+    "app": "Front",
+    "category": "Support and Helpdesk",
+    "id": 14,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "B2B customer support platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST and GraphQL",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.usepylon.com",
+    "confidence": 0.92,
+    "app": "Pylon",
+    "category": "Support and Helpdesk",
+    "id": 15,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Helpdesk & live chat software",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://api.liveagent.com/docs/",
+    "confidence": 0.92,
+    "app": "LiveAgent",
+    "category": "Support and Helpdesk",
+    "id": 16,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "GraphQL",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.plain.com",
+    "confidence": 0.95,
+    "app": "Plain",
+    "category": "Support and Helpdesk",
+    "id": 17,
+    "verification_status": "agent_verified",
+    "description": "Modern customer support platform API"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Customer support and helpdesk platform",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.helpscout.com/mailbox-api/",
+    "confidence": 0.92,
+    "app": "Help Scout",
+    "category": "Support and Helpdesk",
+    "id": 18,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/gorgias",
+    "confidence": 0.95,
+    "app": "Gorgias",
+    "category": "Support and Helpdesk",
+    "id": 19,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Radically personal customer service platform",
+    "auth_methods": [
+      "Basic",
+      "API key"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.gladly.com",
+    "confidence": 0.92,
+    "app": "Gladly",
+    "category": "Support and Helpdesk",
+    "id": 20,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/slack",
+    "confidence": 0.95,
+    "app": "Slack",
+    "category": "Communications and Messaging",
+    "id": 21,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Cloud communications platform API",
+    "auth_methods": [
+      "Basic",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://www.twilio.com/docs/usage/api",
+    "confidence": 0.92,
+    "app": "Twilio",
+    "category": "Communications and Messaging",
+    "id": 22,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Team collaboration and chat software",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://www.zoho.com/cliq/help/rest-api/",
+    "confidence": 0.92,
+    "app": "Zoho Cliq",
+    "category": "Communications and Messaging",
+    "id": 23,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "gemini_research",
+    "description": "Enterprise collaboration and communication suite",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "unknown",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://open.larksuite.com/document/home/index",
+    "confidence": 0.95,
+    "app": "Lark (Larksuite)",
+    "category": "Communications and Messaging",
+    "id": 24,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Team chat and communication app",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://pumble.com/help/integrations/api",
+    "confidence": 0.92,
+    "app": "Pumble",
+    "category": "Communications and Messaging",
+    "id": 25,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/discord",
+    "confidence": 0.95,
+    "app": "Discord",
+    "category": "Communications and Messaging",
+    "id": 26,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "token"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://core.telegram.org/bots/api",
+    "confidence": 0.95,
+    "app": "Telegram",
+    "category": "Communications and Messaging",
+    "id": 27,
+    "verification_status": "agent_verified",
+    "description": "Telegram Bot and messaging API"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Meta WhatsApp Business Cloud API",
+    "auth_methods": [
+      "token",
+      "OAuth2"
+    ],
+    "self_serve": "gated-approval",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+    "confidence": 0.92,
+    "app": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "id": 28,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Cloud call center and phone system",
+    "auth_methods": [
+      "Basic",
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.aircall.io",
+    "confidence": 0.92,
+    "app": "Aircall",
+    "category": "Communications and Messaging",
+    "id": 29,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Communications APIs for SMS, Voice, Video",
+    "auth_methods": [
+      "API key",
+      "Basic"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.vonage.com/en/api",
+    "confidence": 0.92,
+    "app": "Vonage",
+    "category": "Communications and Messaging",
+    "id": 30,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "gated-approval",
+    "api_surface": "REST and gRPC",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developers.google.com/google-ads/api/docs/start",
+    "confidence": 0.95,
+    "app": "Google Ads",
+    "category": "Marketing Ads Email Social",
+    "id": 31,
+    "verification_status": "agent_verified",
+    "description": "Google Ads developer platform"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "gated-approval",
+    "api_surface": "REST (Graph API)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developers.facebook.com/docs/marketing-apis",
+    "confidence": 0.95,
+    "app": "Meta Ads",
+    "category": "Marketing Ads Email Social",
+    "id": 32,
+    "verification_status": "agent_verified",
+    "description": "Meta Marketing and Graph API"
+  },
+  {
+    "source": "grounded_research",
+    "description": "LinkedIn Marketing Developer Platform",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "gated-approval",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://learn.microsoft.com/en-us/linkedin/marketing/",
+    "confidence": 0.92,
+    "app": "LinkedIn Ads",
+    "category": "Marketing Ads Email Social",
+    "id": 33,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "All-in-one sales & marketing platform for agencies",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://highlevel.stoplight.io/docs/integrations",
+    "confidence": 0.92,
+    "app": "GoHighLevel",
+    "category": "Marketing Ads Email Social",
+    "id": 34,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/mailchimp",
+    "confidence": 0.95,
+    "app": "Mailchimp",
+    "category": "Marketing Ads Email Social",
+    "id": 35,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/klaviyo",
+    "confidence": 0.95,
+    "app": "Klaviyo",
+    "category": "Marketing Ads Email Social",
+    "id": 36,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "All-in-one marketing platform for online businesses",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://systeme.io/api-docs",
+    "confidence": 0.92,
+    "app": "systeme.io",
+    "category": "Marketing Ads Email Social",
+    "id": 37,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developers.pinterest.com/docs/api/v5/",
+    "confidence": 0.95,
+    "app": "Pinterest",
+    "category": "Marketing Ads Email Social",
+    "id": 38,
+    "verification_status": "agent_verified",
+    "description": "Social visual discovery and pin API"
+  },
+  {
+    "source": "gemini_research",
+    "description": "Meta Threads API for post publishing and insights",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "unknown",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developers.facebook.com/docs/threads",
+    "confidence": 0.0,
+    "app": "Threads (Meta)",
+    "category": "Marketing Ads Email Social",
+    "id": 39,
+    "verification_status": "unverified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.sendgrid.com/api-reference",
+    "confidence": 0.95,
+    "app": "SendGrid",
+    "category": "Marketing Ads Email Social",
+    "id": 40,
+    "verification_status": "agent_verified",
+    "description": "Cloud transactional and email marketing API"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "GraphQL and REST",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://shopify.dev/docs/api/admin-graphql",
+    "confidence": 0.95,
+    "app": "Shopify",
+    "category": "Ecommerce",
+    "id": 41,
+    "verification_status": "agent_verified",
+    "description": "Multi-channel ecommerce platform APIs"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Open-source ecommerce plugin for WordPress",
+    "auth_methods": [
+      "Basic",
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+    "confidence": 0.92,
+    "app": "WooCommerce",
+    "category": "Ecommerce",
+    "id": 42,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "SaaS ecommerce platform for merchants",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST and GraphQL",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.bigcommerce.com/docs/rest-management",
+    "confidence": 0.92,
+    "app": "BigCommerce",
+    "category": "Ecommerce",
+    "id": 43,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Enterprise B2B and B2C ecommerce engine",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.salesforce.com/docs/commerce/commerce-api",
+    "confidence": 0.92,
+    "app": "Salesforce Commerce Cloud",
+    "category": "Ecommerce",
+    "id": 44,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "gemini_research",
+    "description": "Enterprise open-source ecommerce platform",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST and GraphQL",
+    "api_breadth": "unknown",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.adobe.com/commerce/webapi/",
+    "confidence": 0.0,
+    "app": "Magento (Adobe Commerce)",
+    "category": "Ecommerce",
+    "id": 45,
+    "verification_status": "unverified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Website builder and commerce platform",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developers.squarespace.com",
+    "confidence": 0.92,
+    "app": "Squarespace",
+    "category": "Ecommerce",
+    "id": 46,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Embedded ecommerce shopping cart",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://api-docs.ecwid.com",
+    "confidence": 0.92,
+    "app": "Ecwid",
+    "category": "Ecommerce",
+    "id": 47,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/gumroad",
+    "confidence": 0.95,
+    "app": "Gumroad",
+    "category": "Ecommerce",
+    "id": 48,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Amazon SP-API for seller data and orders",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "gated-approval",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer-docs.amazon.com/sp-api/",
+    "confidence": 0.92,
+    "app": "Amazon Selling Partner",
+    "category": "Ecommerce",
+    "id": 49,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Creator monetization platform",
+    "auth_methods": [
+      "none"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "none found",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "blocked",
+    "blocker": "No public developer API or open documentation available",
+    "evidence_url": "https://www.fanbasis.com",
+    "confidence": 0.9,
+    "app": "fanbasis",
+    "category": "Ecommerce",
+    "id": 50,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "Basic",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.dataforseo.com",
+    "confidence": 0.95,
+    "app": "DataForSEO",
+    "category": "Data SEO and Scraping",
+    "id": 51,
+    "verification_status": "agent_verified",
+    "description": "SEO and SERP data scraping API"
+  },
+  {
+    "source": "grounded_research",
+    "description": "SEO and keyword ranking analysis platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://seranking.com/api.html",
+    "confidence": 0.92,
+    "app": "SE Ranking",
+    "category": "Data SEO and Scraping",
+    "id": 52,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/ahrefs",
+    "confidence": 0.95,
+    "app": "Ahrefs",
+    "category": "Data SEO and Scraping",
+    "id": 53,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/mrscraper",
+    "confidence": 0.95,
+    "app": "MrScraper",
+    "category": "Data SEO and Scraping",
+    "id": 54,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/apify",
+    "confidence": 0.95,
+    "app": "Apify",
+    "category": "Data SEO and Scraping",
+    "id": 55,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/firecrawl",
+    "confidence": 0.95,
+    "app": "Firecrawl",
+    "category": "Data SEO and Scraping",
+    "id": 56,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/brightdata",
+    "confidence": 0.95,
+    "app": "Bright Data",
+    "category": "Data SEO and Scraping",
+    "id": 57,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Product engagement scoring platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://www.sherlockscore.com/api",
+    "confidence": 0.92,
+    "app": "Sherlock",
+    "category": "Data SEO and Scraping",
+    "id": 58,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Enterprise mobile marketing platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "none found",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "blocked",
+    "blocker": "Closed proprietary platform without open developer endpoints",
+    "evidence_url": "https://waterfall.io",
+    "confidence": 0.9,
+    "app": "Waterfall.io",
+    "category": "Data SEO and Scraping",
+    "id": 59,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Data enrichment and outbound sales platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://clay.com/developers",
+    "confidence": 0.92,
+    "app": "Clay",
+    "category": "Data SEO and Scraping",
+    "id": 60,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/github",
+    "confidence": 0.95,
+    "app": "GitHub",
+    "category": "Developer Infra and Data platforms",
+    "id": 61,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/vercel",
+    "confidence": 0.95,
+    "app": "Vercel",
+    "category": "Developer Infra and Data platforms",
+    "id": 62,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Modern cloud hosting and serverless platform",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.netlify.com/api/get-started/",
+    "confidence": 0.92,
+    "app": "Netlify",
+    "category": "Developer Infra and Data platforms",
+    "id": 63,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/cloudflare",
+    "confidence": 0.95,
+    "app": "Cloudflare",
+    "category": "Developer Infra and Data platforms",
+    "id": 64,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/supabase",
+    "confidence": 0.95,
+    "app": "Supabase",
+    "category": "Developer Infra and Data platforms",
+    "id": 65,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/neo4j",
+    "confidence": 0.95,
+    "app": "Neo4j",
+    "category": "Developer Infra and Data platforms",
+    "id": 66,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/snowflake",
+    "confidence": 0.95,
+    "app": "Snowflake",
+    "category": "Developer Infra and Data platforms",
+    "id": 67,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Managed cloud database service",
+    "auth_methods": [
+      "Basic",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://www.mongodb.com/docs/atlas/api/",
+    "confidence": 0.92,
+    "app": "MongoDB Atlas",
+    "category": "Developer Infra and Data platforms",
+    "id": 68,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/datadog",
+    "confidence": 0.95,
+    "app": "Datadog",
+    "category": "Developer Infra and Data platforms",
+    "id": 69,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/sentry",
+    "confidence": 0.95,
+    "app": "Sentry",
+    "category": "Developer Infra and Data platforms",
+    "id": 70,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/notion",
+    "confidence": 0.95,
+    "app": "Notion",
+    "category": "Productivity and Project Management",
+    "id": 71,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/airtable",
+    "confidence": 0.95,
+    "app": "Airtable",
+    "category": "Productivity and Project Management",
+    "id": 72,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/linear",
+    "confidence": 0.95,
+    "app": "Linear",
+    "category": "Productivity and Project Management",
+    "id": 73,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/jira",
+    "confidence": 0.95,
+    "app": "Jira",
+    "category": "Productivity and Project Management",
+    "id": 74,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/asana",
+    "confidence": 0.95,
+    "app": "Asana",
+    "category": "Productivity and Project Management",
+    "id": 75,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Work operating system and project tracking",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "GraphQL",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developer.monday.com/api-reference/docs",
+    "confidence": 0.92,
+    "app": "Monday.com",
+    "category": "Productivity and Project Management",
+    "id": 76,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/clickup",
+    "confidence": 0.95,
+    "app": "ClickUp",
+    "category": "Productivity and Project Management",
+    "id": 77,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/coda",
+    "confidence": 0.95,
+    "app": "Coda",
+    "category": "Productivity and Project Management",
+    "id": 78,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Spreadsheet-like enterprise collaboration tool",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://smartsheet.redoc.ly",
+    "confidence": 0.92,
+    "app": "Smartsheet",
+    "category": "Productivity and Project Management",
+    "id": 79,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/harvest",
+    "confidence": 0.95,
+    "app": "Harvest",
+    "category": "Productivity and Project Management",
+    "id": 80,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/stripe",
+    "confidence": 0.95,
+    "app": "Stripe",
+    "category": "Finance and Fintech",
+    "id": 81,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Financial data aggregator and banking API",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://plaid.com/docs/api/",
+    "confidence": 0.92,
+    "app": "Plaid",
+    "category": "Finance and Fintech",
+    "id": 82,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Cryptocurrency exchange and trading API",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST and GraphQL",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://binance-docs.github.io/apidocs/spot/en/",
+    "confidence": 0.92,
+    "app": "Binance",
+    "category": "Finance and Fintech",
+    "id": 83,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Japanese payment gateway provider",
+    "auth_methods": [
+      "Basic",
+      "API key"
+    ],
+    "self_serve": "gated-partnership",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://www.paygent.co.jp",
+    "confidence": 0.92,
+    "app": "Paygent Connect",
+    "category": "Finance and Fintech",
+    "id": 84,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Electronic billing and payment solutions",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://ipayx.com",
+    "confidence": 0.92,
+    "app": "iPayX",
+    "category": "Finance and Fintech",
+    "id": 85,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/quickbooks",
+    "confidence": 0.95,
+    "app": "QuickBooks",
+    "category": "Finance and Fintech",
+    "id": 86,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/xero",
+    "confidence": 0.95,
+    "app": "Xero",
+    "category": "Finance and Fintech",
+    "id": 87,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/brex",
+    "confidence": 0.95,
+    "app": "Brex",
+    "category": "Finance and Fintech",
+    "id": 88,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/ramp",
+    "confidence": 0.95,
+    "app": "Ramp",
+    "category": "Finance and Fintech",
+    "id": 89,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Private market investment and venture capital database",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "gated-partnership",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "blocked",
+    "blocker": "Requires enterprise data licensing and direct partnership",
+    "evidence_url": "https://pitchbook.com/products/data/direct-data",
+    "confidence": 0.95,
+    "app": "PitchBook",
+    "category": "Finance and Fintech",
+    "id": 90,
+    "verification_status": "human_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "AI research assistant and note-taking tool",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://notebooklm.google.com",
+    "confidence": 0.92,
+    "app": "NotebookLM",
+    "category": "AI Research and Media-native",
+    "id": 91,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "AI meeting assistant and transcription tool",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://otter.ai",
+    "confidence": 0.92,
+    "app": "Otter AI",
+    "category": "AI Research and Media-native",
+    "id": 92,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAUTH2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/fathom",
+    "confidence": 0.95,
+    "app": "Fathom",
+    "category": "AI Research and Media-native",
+    "id": 93,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "composio_toolkit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST (via Composio toolkit)",
+    "api_breadth": "moderate",
+    "has_mcp": true,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.composio.dev/toolkits/consensus",
+    "confidence": 0.95,
+    "app": "Consensus",
+    "category": "AI Research and Media-native",
+    "id": 94,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Document ingestion and parsing API for AI agents",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://docs.reducto.ai",
+    "confidence": 0.92,
+    "app": "Reducto",
+    "category": "AI Research and Media-native",
+    "id": 95,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "gemini_research",
+    "description": null,
+    "auth_methods": [
+      "API key",
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "unknown",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://www.google.com/search?q=Devin+developer+api",
+    "confidence": 0.0,
+    "app": "Devin",
+    "category": "AI Research and Media-native",
+    "id": 96,
+    "verification_status": "unverified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "AI video generation and diffusion models",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "gated-paid",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://higgsfield.ai",
+    "confidence": 0.92,
+    "app": "higgsfield",
+    "category": "AI Research and Media-native",
+    "id": 97,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "CLI tool to render Mermaid diagrams",
+    "auth_methods": [
+      "other"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "none found",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://github.com/mermaid-js/mermaid-cli",
+    "confidence": 0.92,
+    "app": "Mermaid CLI",
+    "category": "AI Research and Media-native",
+    "id": 98,
+    "verification_status": "agent_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "Captions and transcription retrieval API",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://developers.google.com/youtube/v3/docs/captions",
+    "confidence": 0.92,
+    "app": "YouTube Transcript",
+    "category": "AI Research and Media-native",
+    "id": 99,
+    "verification_status": "human_verified"
+  },
+  {
+    "source": "grounded_research",
+    "description": "AI conversation recorder and insight summarizer",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "moderate",
+    "has_mcp": false,
+    "buildability_verdict": "ready-today",
+    "blocker": null,
+    "evidence_url": "https://grain.com",
+    "confidence": 0.92,
+    "app": "Grain",
+    "category": "AI Research and Media-native",
+    "id": 100,
+    "verification_status": "agent_verified"
+  }
+]
